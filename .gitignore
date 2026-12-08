@@ -1,0 +1,29 @@
+# 构建缓存
+/target/
+**/*.rs.bk
+
+# 扫描 / 测试脚本与结果（不入库）
+scan.py
+scan_full.py
+watch_scan.py
+scan_*.json
+runtime_result_raw.json
+SCAN_LOG.md
+bash.exe.stackdump
+
+# 本地备份
+/backup/
+
+# 第三方工具
+sgn.exe
+
+# 载荷：只保留演示用的 calc.bin
+src/1201.bin
+src/1202.bin
+src/msgbox.bin
+src/payload.bin
+
+# shell/ 下的构建产物，只保留 msgbox.c 源码
+shell/*.bin
+shell/*.o
+shell/*.s
